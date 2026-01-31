@@ -37,7 +37,8 @@ export default function CargoDiaryApp() {
       try {
         // Firebase Realtime Database에서 데이터 읽기
         const response = await fetch(
-          'https://cargo-diary-bdc80-default-rtdb.firebaseio.com/user-data.json'
+          'https://cargo-diary-bdc80-default-rtdb.firebaseio.com//user-data.json'
+
 
         );
         if (response.ok) {
