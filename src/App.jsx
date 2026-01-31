@@ -37,7 +37,8 @@ export default function CargoDiaryApp() {
       try {
         // Firebase Realtime Database에서 데이터 읽기
         const response = await fetch(
-          `https://cargo-diary-default-rtdb.firebaseio.com/user-data.json`
+          'https://cargo-diary-bdc80-default-rtdb.firebaseio.com/user-data.json'
+
         );
         if (response.ok) {
           const cloudData = await response.json();
@@ -75,7 +76,8 @@ export default function CargoDiaryApp() {
       // 2. Firebase에 백업 저장 시도 (온라인일 때만)
       try {
         await fetch(
-          `https://cargo-diary-default-rtdb.firebaseio.com/user-data.json`,
+          'https://cargo-diary-bdc80-default-rtdb.firebaseio.com/user-data.json'
+,'
           {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
