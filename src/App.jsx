@@ -77,8 +77,8 @@ export default function CargoDiaryApp() {
       // 2. Firebase에 백업 저장 시도 (온라인일 때만)
       try {
         await fetch(
-          'https://cargo-diary-bdc80-default-rtdb.firebaseio.com/user-data.json'
-,'
+          'https://cargo-diary-bdc80-default-rtdb.firebaseio.com/user-data.json',
+
           {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
