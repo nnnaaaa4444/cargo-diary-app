@@ -1,0 +1,1 @@
+# cargo-diary-app
